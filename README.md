@@ -151,6 +151,20 @@ A local-first AI agent project exploring intelligent coordination of Python tool
 
 <div align="center">
 
+## ◈ PUBLIC WORK ◈
+
+</div>
+
+| Repository | Description |
+|---|---|
+| [ctf-writeups](https://github.com/PrashantTiwari3231-hub/ctf-writeups) | CTF writeups — forensics, steganography, crypto (QUANTUM GHOST V4 analysis) |
+| [hash-identifier](https://github.com/PrashantTiwari3231-hub/hash-identifier) | Python CLI that identifies hash algorithms by format, with tests |
+| [santa-promises](https://github.com/PrashantTiwari3231-hub/santa-promises) | Santa Promises showcase — live Promise & Memory Platform ([future-santa.pages.dev](https://future-santa.pages.dev)) |
+
+---
+
+<div align="center">
+
 ## ◈ PYTHON PROJECTS ◈
 
 </div>
@@ -159,7 +173,7 @@ A local-first AI agent project exploring intelligent coordination of Python tool
 |---|---|
 | [day2python](https://github.com/PrashantTiwari3231-hub/day2python) | Python learning and programming exercises |
 | [operation-in-list](https://github.com/PrashantTiwari3231-hub/operation-in-list) | Python list operations and practice |
-| [list-of-python](https://github.com/PrashantTiwari3231-hub/list-of-python) | Python learning repository |
+| [list-of-python](https://github.com/PrashantTiwari3231-hub/list-of-python) | Python list basics, methods, and comprehensions |
 
 ---
 
